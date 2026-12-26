@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="te">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><title>Rajeev AI | Telugu Study Toolkit</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="#"><span>R</span> Rajeev AI</a><nav><a href="#planner">Planner</a><a href="#quiz">Quiz</a><a href="#notes">Notes</a></nav></header>
+<main>
+<section class="hero"><p class="kicker">TELUGU LEARNING • EXAM PREPARATION</p><h1>చదువు సులభం.<br><em>లక్ష్యం స్పష్టం.</em></h1><p>తెలుగులో చదవడానికి, రోజువారీ ప్రణాళిక రూపొందించడానికి, అభ్యాస ప్రశ్నలు ప్రయత్నించడానికి ఒక ఉచిత చిన్న సాధనం.</p><a class="cta" href="#planner">ప్రారంభించండి ↓</a></section>
+<section class="section" id="planner"><div class="heading"><div><p class="kicker">01 / PLAN</p><h2>రోజువారీ స్టడీ ప్లానర్</h2></div><p>ఈరోజు చదవాల్సిన సమయాన్ని విభజించుకోండి.</p></div>
+<div class="panel"><div class="fields"><label>విషయం<input id="topic" placeholder="ఉదా: భారత చరిత్ర"></label><label>చదివే సమయం (గంటలు)<input id="hours" type="number" min="1" max="16" value="6"></label></div><button id="planBtn">నా ప్లాన్ తయారు చేయి</button><div id="planOutput" class="output" aria-live="polite">మీ ప్రణాళిక ఇక్కడ కనిపిస్తుంది.</div></div></section>
+<section class="section" id="quiz"><div class="heading"><div><p class="kicker">02 / PRACTICE</p><h2>చిన్న ప్రాక్టీస్ క్విజ్</h2></div><p>ప్రశ్నకు సమాధానం ఎంచుకుని మీ జ్ఞానాన్ని పరీక్షించుకోండి.</p></div>
+<div class="panel"><div class="quiztop"><span id="qCount">ప్రశ్న 1 / 3</span><span id="score">స్కోరు: 0</span></div><h3 id="question"></h3><div id="choices" class="choices"></div><p id="feedback" class="feedback" aria-live="polite"></p><button id="nextBtn" class="secondary" disabled>తదుపరి ప్రశ్న</button></div></section>
+<section class="section" id="notes"><div class="heading"><div><p class="kicker">03 / NOTES</p><h2>నా స్టడీ నోట్స్</h2></div><p>మీ బ్రౌజర్‌లోనే నోట్స్ సేవ్ అవుతాయి.</p></div><div class="panel"><label>శీర్షిక<input id="noteTitle" placeholder="నోట్ పేరు"></label><label>నోట్స్<textarea id="noteText" rows="5" placeholder="ఇక్కడ మీ ముఖ్యమైన పాయింట్లు రాయండి..."></textarea></label><div class="actions"><button id="saveNote">నోట్ సేవ్ చేయి</button><button id="clearNote" class="secondary">క్లియర్</button></div><p id="noteStatus" class="feedback" aria-live="polite"></p><div id="savedNotes" class="saved"></div></div></section>
+<section class="disclaimer"><b>గమనిక:</b> ఇది కమ్యూనిటీ అభివృద్ధి కోసం రూపొందించిన ప్రారంభ ఓపెన్-సోర్స్ విద్యా సాధనం. క్విజ్‌లోని ప్రశ్నలు నమూనా ప్రశ్నలు మాత్రమే; అధికారిక పరీక్షా మెటీరియల్ కాదు. నోట్స్ మీ ప్రస్తుత బ్రౌజర్‌లో మాత్రమే నిల్వ అవుతాయి.</section>
+</main><footer><span>Rajeev AI Telugu Study Toolkit · Open source</span><a href="https://github.com/rajeevai2000-web">GitHub</a></footer>
+<script src="app.js"></script></body></html>
